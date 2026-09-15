@@ -1,0 +1,12 @@
+{
+  "name": "team-ui-tools",
+  "description": "チーム共通のUI設計・改善Skillを配布するカタログ",
+  "owner": { "name": "YOUR_TEAM" },
+  "plugins": [
+    {
+      "name": "ui-design-kit",
+      "source": "./plugins/ui-design-kit",
+      "description": "プロジェクト設定と分離したUI設計・改善の共通ルール"
+    }
+  ]
+}
