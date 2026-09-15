@@ -1,7 +1,7 @@
 {
   "name": "team-ui-tools",
   "description": "チーム共通のUI設計・改善Skillを配布するカタログ",
-  "owner": { "name": "YOUR_TEAM" },
+  "owner": { "name": "ryo28ab" },
   "plugins": [
     {
       "name": "ui-design-kit",

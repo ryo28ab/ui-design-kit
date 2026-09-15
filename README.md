@@ -9,7 +9,7 @@
 チームリポジトリへの閲覧権限とGit認証を用意し、Claude Codeで実行します。
 
 ```text
-/plugin marketplace add https://github.com/YOUR_ORG/ui-design-kit.git
+/plugin marketplace add https://github.com/ryo28ab/ui-design-kit.git
 /plugin install ui-design-kit@team-ui-tools
 ```
 
